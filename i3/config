@@ -131,6 +131,19 @@ set $ws8 "8"
 set $ws9 "9"
 set $ws10 "10"
 
+# set default layout for worskpaces
+workspace 1 output HDMI-2
+workspace 2 output HDMI-2
+workspace 3 output HDMI-2
+workspace 4 output eDP-1
+
+# autostart apps and assign workspaces to apps
+assign [class="firefox"] 1
+
+exec --no-startup-id firefox
+exec --no-startup-id i3-msg 'workspace 2; exec i3-sensible-terminal'
+exec --no-startup-id i3-msg 'workspace 3; exec i3-sensible-terminal'
+
 # switch to workspace
 bindsym $mod+1 workspace number $ws1
 bindsym $mod+2 workspace number $ws2
