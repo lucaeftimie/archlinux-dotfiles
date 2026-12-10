@@ -7,7 +7,7 @@ return {
         },
         opts = {
             keymap = {preset = "super-tab"} ,
-            appearrance = {
+            appearance = {
                 nerd_font_variant = "mono",
             },
             completion = {
